@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body{
+            background-image: url("17153.webp");
+            color: white;
+            width: 100%;
+            height: 100vh;
+            overflow: hidden;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            font-family: Tahoma, sans-serif;
+        }
+        .form{
+            width: 300px;
+            height: 350px;
+            background-color: rgba(248, 3, 3, 0.3);    
+            padding: 10px;
+        }
+        .form h3{
+            text-align: center;
+        }
+        form input{
+            width: 99%;
+            padding: 5px 0px;
+            outline: none;
+        }
+        .submit{
+            background-color: rgba(202, 16, 16, 1);
+            color: white;
+            border: 1px solid rgba(202, 16, 16, 1);
+            width: 100%;
+        }
+        .submit:hover{
+            background-color: rgb(154, 26, 26);
+            transition: 0.3s;
+        }
+        #userspan{
+            color: rgb(117, 164, 78);
+            font-size: x-small;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="form">
+        <form action="" onsubmit="valid(event)">
+            <h3>Data</h3>
+            <hr>
+            <label for="username">Username</label><br>
+            <input type="text" name="username" id="username" placeholder="Enter your name" oninput="validname()"><br>
+            <span id="userspan"></span><br>
+            <label for="rollno">Roll No.</label><br>
+            <input type="text" name="rollno" id="rollno" placeholder="Enter your Roll-no" maxlength="4"><br>
+            <span id="ID-span"></span><br>
+            <label for="class">Class</label><br>
+            <input type="text" name="class" placeholder="Enter your class" id="class" ><br>
+            <span id="rollnospan"></span><br><br>
+            <input type="submit" class="submit" value="Submit">
+        </form>
+    </div>
+</body>
+<script src="node.js"></script>
+</html>
